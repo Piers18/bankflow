@@ -1,0 +1,1109 @@
+{
+  "version": "2.0.0",
+  "seed": 42,
+  "source_sha256": "74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8",
+  "n_raw": 41188,
+  "n_clean": 41176,
+  "duplicates": 12,
+  "prevalence": 0.11266271614532737,
+  "features": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "pdays",
+    "previous",
+    "poutcome"
+  ],
+  "excluded": [
+    "duration",
+    "campaign",
+    "contact",
+    "month",
+    "day_of_week",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "splits": {
+    "train": [
+      0,
+      28823
+    ],
+    "calibration": [
+      28823,
+      31911
+    ],
+    "policy_validation": [
+      31911,
+      34999
+    ],
+    "test": [
+      34999,
+      41176
+    ]
+  },
+  "prevalences": {
+    "train": 0.05575408527911737,
+    "calibration": 0.14151554404145078,
+    "policy_validation": 0.07124352331606218,
+    "test": 0.38449085316496684
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "train_start": 0,
+      "train_end": 18322,
+      "validation_start": 18323,
+      "validation_end": 21822,
+      "train_prevalence": 0.044697920646182394,
+      "validation_prevalence": 0.058
+    },
+    {
+      "fold": 2,
+      "train_start": 0,
+      "train_end": 21822,
+      "validation_start": 21823,
+      "validation_end": 25322,
+      "train_prevalence": 0.0468313247491179,
+      "validation_prevalence": 0.052
+    },
+    {
+      "fold": 3,
+      "train_start": 0,
+      "train_end": 25322,
+      "validation_start": 25323,
+      "validation_end": 28822,
+      "train_prevalence": 0.04754570943411128,
+      "validation_prevalence": 0.11514285714285714
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Logística lineal",
+      "family": "logistic",
+      "params": {},
+      "context": false,
+      "pca": false,
+      "folds": [
+        {
+          "fold": 1,
+          "n": 3500,
+          "prevalence": 0.058,
+          "ap": 0.056052332814582204,
+          "ap_lift": 0.9664195312859,
+          "roc_auc": 0.48745015247478296,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.18226600985221675,
+          "brier": 0.05495735457780167,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 2,
+          "n": 3500,
+          "prevalence": 0.052,
+          "ap": 0.0516449804549278,
+          "ap_lift": 0.9931727010563038,
+          "roc_auc": 0.5073847942292788,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.19230769230769232,
+          "brier": 0.049659593814164134,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 3,
+          "n": 3500,
+          "prevalence": 0.11514285714285714,
+          "ap": 0.16480194668491777,
+          "ap_lift": 1.4312824153776977,
+          "roc_auc": 0.6017265567975412,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.31265508684863524,
+          "brier": 0.10605105089444829,
+          "contact_fraction": 0.0
+        }
+      ],
+      "ap_mean": 0.09083308665147592,
+      "ap_std": 0.05233482193014972,
+      "ap_lift_mean": 1.1302915492399672,
+      "roc_auc_mean": 0.5321871678338677,
+      "capture_top20_mean": 0.22907626300284809,
+      "seconds": 0.38567308301571757
+    },
+    {
+      "name": "Logística con spline de edad",
+      "family": "logistic",
+      "params": {
+        "spline": true
+      },
+      "context": false,
+      "pca": false,
+      "folds": [
+        {
+          "fold": 1,
+          "n": 3500,
+          "prevalence": 0.058,
+          "ap": 0.056120484046471686,
+          "ap_lift": 0.9675945525253739,
+          "roc_auc": 0.48394793893836907,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.17733990147783252,
+          "brier": 0.05497585221599902,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 2,
+          "n": 3500,
+          "prevalence": 0.052,
+          "ap": 0.052649891190303985,
+          "ap_lift": 1.012497907505846,
+          "roc_auc": 0.5128792997237843,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.1978021978021978,
+          "brier": 0.049635751089232065,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 3,
+          "n": 3500,
+          "prevalence": 0.11514285714285714,
+          "ap": 0.1809129400323639,
+          "ap_lift": 1.5712041938294632,
+          "roc_auc": 0.6262928744779026,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.34987593052109184,
+          "brier": 0.10583767086900858,
+          "contact_fraction": 0.0
+        }
+      ],
+      "ap_mean": 0.0965611050897132,
+      "ap_std": 0.059662580664586656,
+      "ap_lift_mean": 1.1837655512868943,
+      "roc_auc_mean": 0.5410400377133521,
+      "capture_top20_mean": 0.24167267660037406,
+      "seconds": 0.3016652499791235
+    },
+    {
+      "name": "Random Forest",
+      "family": "forest",
+      "params": {
+        "min_samples_leaf": 20,
+        "max_depth": 10
+      },
+      "context": false,
+      "pca": false,
+      "folds": [
+        {
+          "fold": 1,
+          "n": 3500,
+          "prevalence": 0.058,
+          "ap": 0.05538281791747703,
+          "ap_lift": 0.9548761709909833,
+          "roc_auc": 0.48221102629498974,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.1921182266009852,
+          "brier": 0.054991106832184194,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 2,
+          "n": 3500,
+          "prevalence": 0.052,
+          "ap": 0.0541027089326139,
+          "ap_lift": 1.0404367102425751,
+          "roc_auc": 0.5167509554941743,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.2087912087912088,
+          "brier": 0.04935213324304459,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 3,
+          "n": 3500,
+          "prevalence": 0.11514285714285714,
+          "ap": 0.17528961821717368,
+          "ap_lift": 1.522366411315404,
+          "roc_auc": 0.6068547886332007,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.31017369727047145,
+          "brier": 0.10594413145055488,
+          "contact_fraction": 0.0
+        }
+      ],
+      "ap_mean": 0.09492504835575488,
+      "ap_std": 0.056828735316512946,
+      "ap_lift_mean": 1.1725597641829875,
+      "roc_auc_mean": 0.5352722568074549,
+      "capture_top20_mean": 0.23702771088755514,
+      "seconds": 1.4798672079341486
+    },
+    {
+      "name": "HistGradientBoosting",
+      "family": "boosting",
+      "params": {
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 5.0
+      },
+      "context": false,
+      "pca": false,
+      "folds": [
+        {
+          "fold": 1,
+          "n": 3500,
+          "prevalence": 0.058,
+          "ap": 0.058270509326256596,
+          "ap_lift": 1.0046639539009758,
+          "roc_auc": 0.4803934312578535,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.21674876847290642,
+          "brier": 0.05502125017479191,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 2,
+          "n": 3500,
+          "prevalence": 0.052,
+          "ap": 0.0508917058516056,
+          "ap_lift": 0.9786866509924155,
+          "roc_auc": 0.5054158469619592,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.19230769230769232,
+          "brier": 0.04940845367470633,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 3,
+          "n": 3500,
+          "prevalence": 0.11514285714285714,
+          "ap": 0.16211221392198127,
+          "ap_lift": 1.4079224534167107,
+          "roc_auc": 0.6084984989075316,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.29280397022332505,
+          "brier": 0.1059329296978098,
+          "contact_fraction": 0.0
+        }
+      ],
+      "ap_mean": 0.09042480969994782,
+      "ap_std": 0.050780078956544204,
+      "ap_lift_mean": 1.130424352770034,
+      "roc_auc_mean": 0.5314359257091148,
+      "capture_top20_mean": 0.23395347700130795,
+      "seconds": 1.4880815000506118
+    }
+  ],
+  "ablation": [
+    {
+      "name": "HGB con macro",
+      "family": "boosting",
+      "params": {
+        "max_leaf_nodes": 15,
+        "learning_rate": 0.05
+      },
+      "context": true,
+      "pca": false,
+      "folds": [
+        {
+          "fold": 1,
+          "n": 3500,
+          "prevalence": 0.058,
+          "ap": 0.05246268230104292,
+          "ap_lift": 0.9045290051903951,
+          "roc_auc": 0.4402173344628868,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.1477832512315271,
+          "brier": 0.05591183786037155,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 2,
+          "n": 3500,
+          "prevalence": 0.052,
+          "ap": 0.04867464134944799,
+          "ap_lift": 0.9360507951816921,
+          "roc_auc": 0.4667853996515841,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.17032967032967034,
+          "brier": 0.04998941372684166,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 3,
+          "n": 3500,
+          "prevalence": 0.11514285714285714,
+          "ap": 0.12742842192148923,
+          "ap_lift": 1.1066984534124376,
+          "roc_auc": 0.5288997356763249,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.24069478908188585,
+          "brier": 0.10920553853005094,
+          "contact_fraction": 0.0
+        }
+      ],
+      "ap_mean": 0.07618858185732671,
+      "ap_std": 0.036265026503170206,
+      "ap_lift_mean": 0.9824260845948416,
+      "roc_auc_mean": 0.47863415659693187,
+      "capture_top20_mean": 0.18626923688102778,
+      "seconds": 1.562764749978669
+    },
+    {
+      "name": "HGB con PCA macro",
+      "family": "boosting",
+      "params": {
+        "max_leaf_nodes": 15,
+        "learning_rate": 0.05
+      },
+      "context": true,
+      "pca": true,
+      "folds": [
+        {
+          "fold": 1,
+          "n": 3500,
+          "prevalence": 0.058,
+          "ap": 0.06067986299514419,
+          "ap_lift": 1.0462045343990378,
+          "roc_auc": 0.5010929476117264,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.20689655172413793,
+          "brier": 0.05517268029639926,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 2,
+          "n": 3500,
+          "prevalence": 0.052,
+          "ap": 0.04301139127069199,
+          "ap_lift": 0.8271421398209999,
+          "roc_auc": 0.4164431108373242,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.15934065934065933,
+          "brier": 0.05032103739583649,
+          "contact_fraction": 0.0
+        },
+        {
+          "fold": 3,
+          "n": 3500,
+          "prevalence": 0.11514285714285714,
+          "ap": 0.13909212648504876,
+          "ap_lift": 1.2079961357262299,
+          "roc_auc": 0.5921006561220296,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "capture_top20": 0.2531017369727047,
+          "brier": 0.10921388473885302,
+          "contact_fraction": 0.0
+        }
+      ],
+      "ap_mean": 0.08092779358362832,
+      "ap_std": 0.041756124817563293,
+      "ap_lift_mean": 1.0271142699820892,
+      "roc_auc_mean": 0.50321223819036,
+      "capture_top20_mean": 0.20644631601250066,
+      "seconds": 1.4768253749934956
+    }
+  ],
+  "selected": {
+    "name": "Optuna 14 logistic",
+    "family": "logistic",
+    "params": {
+      "C": 0.20062082494946587,
+      "spline": true
+    },
+    "context": false,
+    "pca": false,
+    "folds": [
+      {
+        "fold": 1,
+        "n": 3500,
+        "prevalence": 0.058,
+        "ap": 0.05703382580297976,
+        "ap_lift": 0.9833418241893062,
+        "roc_auc": 0.4839210448071168,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "capture_top20": 0.1724137931034483,
+        "brier": 0.054957514773513,
+        "contact_fraction": 0.0
+      },
+      {
+        "fold": 2,
+        "n": 3500,
+        "prevalence": 0.052,
+        "ap": 0.06689849014989843,
+        "ap_lift": 1.2865094259595853,
+        "roc_auc": 0.5335060509111142,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "capture_top20": 0.22527472527472528,
+        "brier": 0.04927166462598279,
+        "contact_fraction": 0.0
+      },
+      {
+        "fold": 3,
+        "n": 3500,
+        "prevalence": 0.11514285714285714,
+        "ap": 0.17596426909879767,
+        "ap_lift": 1.5282256621483667,
+        "roc_auc": 0.6254844398365184,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "capture_top20": 0.3225806451612903,
+        "brier": 0.10582969126997896,
+        "contact_fraction": 0.0
+      }
+    ],
+    "ap_mean": 0.09996552835055862,
+    "ap_std": 0.05388991462328785,
+    "ap_lift_mean": 1.2660256374324195,
+    "roc_auc_mean": 0.5476371785182498,
+    "capture_top20_mean": 0.24008972117982127,
+    "seconds": 0.30972804105840623
+  },
+  "trials": 18,
+  "threshold": 0.16056224197113017,
+  "calibration": {
+    "validation_raw": {
+      "n": 3088,
+      "prevalence": 0.07124352331606218,
+      "ap": 0.09804356249460192,
+      "ap_lift": 1.376175095378776,
+      "roc_auc": 0.5433926080892608,
+      "precision": 0.3333333333333333,
+      "recall": 0.04090909090909091,
+      "f1": 0.0728744939271255,
+      "capture_top20": 0.2545454545454545,
+      "brier": 0.065940383156928,
+      "contact_fraction": 0.008743523316062176
+    },
+    "validation_calibrated": {
+      "n": 3088,
+      "prevalence": 0.07124352331606218,
+      "ap": 0.09804356249460192,
+      "ap_lift": 1.376175095378776,
+      "roc_auc": 0.5433926080892608,
+      "precision": 0.10365853658536585,
+      "recall": 0.2318181818181818,
+      "f1": 0.14325842696629212,
+      "capture_top20": 0.2545454545454545,
+      "brier": 0.0705069823516247,
+      "contact_fraction": 0.15932642487046633
+    },
+    "slope": 1.116627910217428,
+    "intercept": 1.1807537126399366
+  },
+  "validation": {
+    "n": 3088,
+    "prevalence": 0.07124352331606218,
+    "ap": 0.09804356249460192,
+    "ap_lift": 1.376175095378776,
+    "roc_auc": 0.5433926080892608,
+    "precision": 0.10365853658536585,
+    "recall": 0.2318181818181818,
+    "f1": 0.14325842696629212,
+    "capture_top20": 0.2545454545454545,
+    "brier": 0.0705069823516247,
+    "contact_fraction": 0.15932642487046633
+  },
+  "test": {
+    "n": 6177,
+    "prevalence": 0.38449085316496684,
+    "ap": 0.5207578780147195,
+    "ap_lift": 1.3544090157881779,
+    "roc_auc": 0.6346621445776461,
+    "precision": 0.46505797555625195,
+    "recall": 0.6248421052631579,
+    "f1": 0.5332375134746676,
+    "capture_top20": 0.3128421052631579,
+    "brier": 0.24764940428421636,
+    "contact_fraction": 0.5165938157681722
+  },
+  "baselines_test": {
+    "dummy_train_prior": {
+      "n": 6177,
+      "prevalence": 0.38449085316496684,
+      "ap": 0.38449085316496684,
+      "ap_lift": 1.0,
+      "roc_auc": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "capture_top20": 0.20042105263157894,
+      "brier": 0.34472549955747755,
+      "contact_fraction": 0.0
+    },
+    "previous_success": {
+      "n": 6177,
+      "prevalence": 0.38449085316496684,
+      "ap": 0.49351299095954115,
+      "ap_lift": 1.2835493663819306,
+      "roc_auc": 0.6264716631135968,
+      "precision": 0.7002561912894961,
+      "recall": 0.3452631578947368,
+      "f1": 0.4624929498025945,
+      "capture_top20": 0.35326315789473683,
+      "brier": 0.3085640278452323,
+      "contact_fraction": 0.18957422697102153
+    }
+  },
+  "confusion_matrix": [
+    [
+      2095,
+      1707
+    ],
+    [
+      891,
+      1484
+    ]
+  ],
+  "importance": [
+    {
+      "feature": "pdays",
+      "importance": 0.018819677508185625,
+      "std": 0.0022233381414067128
+    },
+    {
+      "feature": "poutcome",
+      "importance": 0.008446393455334097,
+      "std": 0.0019327399065041343
+    },
+    {
+      "feature": "previous",
+      "importance": 0.0048892689485709705,
+      "std": 0.002033764443333462
+    },
+    {
+      "feature": "default",
+      "importance": 0.0027352940173937072,
+      "std": 0.0015295318788151801
+    },
+    {
+      "feature": "education",
+      "importance": 0.0008716594203053499,
+      "std": 0.0006584991368748618
+    },
+    {
+      "feature": "loan",
+      "importance": 0.00011125818616487815,
+      "std": 0.0010362064047414932
+    },
+    {
+      "feature": "marital",
+      "importance": -0.0007164653637844083,
+      "std": 0.0027757554055382353
+    },
+    {
+      "feature": "housing",
+      "importance": -0.0007198217992059781,
+      "std": 0.0008027812815137685
+    },
+    {
+      "feature": "age",
+      "importance": -0.004130990737716448,
+      "std": 0.0025373722653325766
+    },
+    {
+      "feature": "job",
+      "importance": -0.004977026256353181,
+      "std": 0.0024904351916558896
+    }
+  ],
+  "segment_candidates": [
+    {
+      "k": 2,
+      "silhouette": 0.2245104443005174,
+      "min_share": 0.4205669083717864,
+      "stability_ari": 1.0,
+      "inertia": 69243.36111615348
+    },
+    {
+      "k": 3,
+      "silhouette": 0.17800886099880767,
+      "min_share": 0.27752142386288725,
+      "stability_ari": 1.0,
+      "inertia": 61487.24708756637
+    },
+    {
+      "k": 4,
+      "silhouette": 0.16716156489817183,
+      "min_share": 0.15515387017312562,
+      "stability_ari": 0.9759063194457592,
+      "inertia": 57484.49399986408
+    },
+    {
+      "k": 5,
+      "silhouette": 0.17033147470198534,
+      "min_share": 0.1366963883010096,
+      "stability_ari": 0.9710196068846857,
+      "inertia": 54132.1756678097
+    },
+    {
+      "k": 6,
+      "silhouette": 0.18291077492724514,
+      "min_share": 0.0965895291954342,
+      "stability_ari": 0.845347353508798,
+      "inertia": 51197.29747432987
+    }
+  ],
+  "segment_selected": {
+    "k": 2,
+    "silhouette": 0.2245104443005174,
+    "min_share": 0.4205669083717864,
+    "stability_ari": 1.0,
+    "inertia": 69243.36111615348
+  },
+  "segments": [
+    {
+      "id": 0,
+      "name": "Segmento 1",
+      "n_train": 12122,
+      "age_mean": 49.412225705329156,
+      "job_mode": "blue-collar",
+      "marital_mode": "married",
+      "education_mode": "university.degree",
+      "n_test": 2475,
+      "test_prevalence": 0.4028282828282828,
+      "metrics": {
+        "n": 2475,
+        "prevalence": 0.4028282828282828,
+        "ap": 0.5296090659272956,
+        "ap_lift": 1.314726618024129,
+        "roc_auc": 0.6358218769977049,
+        "precision": 0.4991961414790997,
+        "recall": 0.6228686058174524,
+        "f1": 0.5542168674698795,
+        "capture_top20": 0.2768304914744233,
+        "brier": 0.2593779533779878,
+        "contact_fraction": 0.5026262626262626
+      }
+    },
+    {
+      "id": 1,
+      "name": "Segmento 2",
+      "n_train": 16701,
+      "age_mean": 33.476917549847315,
+      "job_mode": "admin.",
+      "marital_mode": "married",
+      "education_mode": "university.degree",
+      "n_test": 3702,
+      "test_prevalence": 0.3722312263641275,
+      "metrics": {
+        "n": 3702,
+        "prevalence": 0.3722312263641275,
+        "ap": 0.5258350322028477,
+        "ap_lift": 1.412656958791685,
+        "roc_auc": 0.6363890144863094,
+        "precision": 0.44324601951720594,
+        "recall": 0.6262699564586357,
+        "f1": 0.5190977443609023,
+        "capture_top20": 0.33454281567489114,
+        "brier": 0.23980819439575493,
+        "contact_fraction": 0.5259319286871961
+      }
+    }
+  ],
+  "error_groups": [
+    {
+      "group_by": "segment",
+      "group": "0",
+      "n": 2475,
+      "fp": 623,
+      "fn": 376,
+      "positives": 997
+    },
+    {
+      "group_by": "segment",
+      "group": "1",
+      "n": 3702,
+      "fp": 1084,
+      "fn": 515,
+      "positives": 1378
+    },
+    {
+      "group_by": "job",
+      "group": "admin.",
+      "n": 1952,
+      "fp": 448,
+      "fn": 345,
+      "positives": 762
+    },
+    {
+      "group_by": "job",
+      "group": "blue-collar",
+      "n": 546,
+      "fp": 98,
+      "fn": 87,
+      "positives": 154
+    },
+    {
+      "group_by": "job",
+      "group": "entrepreneur",
+      "n": 125,
+      "fp": 18,
+      "fn": 25,
+      "positives": 40
+    },
+    {
+      "group_by": "job",
+      "group": "housemaid",
+      "n": 153,
+      "fp": 25,
+      "fn": 29,
+      "positives": 64
+    },
+    {
+      "group_by": "job",
+      "group": "management",
+      "n": 428,
+      "fp": 97,
+      "fn": 66,
+      "positives": 162
+    },
+    {
+      "group_by": "job",
+      "group": "retired",
+      "n": 712,
+      "fp": 379,
+      "fn": 12,
+      "positives": 320
+    },
+    {
+      "group_by": "job",
+      "group": "self-employed",
+      "n": 203,
+      "fp": 80,
+      "fn": 24,
+      "positives": 64
+    },
+    {
+      "group_by": "job",
+      "group": "services",
+      "n": 372,
+      "fp": 69,
+      "fn": 67,
+      "positives": 120
+    },
+    {
+      "group_by": "job",
+      "group": "student",
+      "n": 479,
+      "fp": 268,
+      "fn": 0,
+      "positives": 211
+    },
+    {
+      "group_by": "job",
+      "group": "technician",
+      "n": 903,
+      "fp": 166,
+      "fn": 177,
+      "positives": 358
+    },
+    {
+      "group_by": "job",
+      "group": "unemployed",
+      "n": 242,
+      "fp": 35,
+      "fn": 54,
+      "positives": 98
+    },
+    {
+      "group_by": "job",
+      "group": "unknown",
+      "n": 62,
+      "fp": 24,
+      "fn": 5,
+      "positives": 22
+    }
+  ],
+  "local_examples": [
+    {
+      "row_index": 32577,
+      "input": {
+        "age": 43,
+        "job": "blue-collar",
+        "marital": "married",
+        "education": "basic.4y",
+        "default": "unknown",
+        "housing": "unknown",
+        "loan": "unknown",
+        "pdays": 999,
+        "previous": 0,
+        "poutcome": "nonexistent"
+      },
+      "probability": 0.04499818600204898,
+      "actual": 0,
+      "explanation": [
+        {
+          "feature": "education",
+          "reference": "university.degree",
+          "delta": -0.018651099748469936
+        },
+        {
+          "feature": "default",
+          "reference": "no",
+          "delta": -0.013467954990195305
+        },
+        {
+          "feature": "housing",
+          "reference": "yes",
+          "delta": -0.010517424079354909
+        },
+        {
+          "feature": "loan",
+          "reference": "no",
+          "delta": -0.009913285369745006
+        },
+        {
+          "feature": "age",
+          "reference": 39.0,
+          "delta": -0.003468920431190743
+        },
+        {
+          "feature": "job",
+          "reference": "admin.",
+          "delta": 0.0014232696693631738
+        },
+        {
+          "feature": "marital",
+          "reference": "married",
+          "delta": 3.469446951953614e-17
+        },
+        {
+          "feature": "pdays",
+          "reference": 999.0,
+          "delta": 3.469446951953614e-17
+        },
+        {
+          "feature": "previous",
+          "reference": 0.0,
+          "delta": 3.469446951953614e-17
+        },
+        {
+          "feature": "poutcome",
+          "reference": "nonexistent",
+          "delta": 3.469446951953614e-17
+        }
+      ]
+    },
+    {
+      "row_index": 32373,
+      "input": {
+        "age": 26,
+        "job": "student",
+        "marital": "single",
+        "education": "basic.9y",
+        "default": "unknown",
+        "housing": "yes",
+        "loan": "no",
+        "pdays": 3,
+        "previous": 2,
+        "poutcome": "success"
+      },
+      "probability": 0.5852940233832893,
+      "actual": 0,
+      "explanation": [
+        {
+          "feature": "pdays",
+          "reference": 999.0,
+          "delta": 0.21817239850912534
+        },
+        {
+          "feature": "job",
+          "reference": "admin.",
+          "delta": 0.18141986358100803
+        },
+        {
+          "feature": "previous",
+          "reference": 0.0,
+          "delta": 0.16592791214271796
+        },
+        {
+          "feature": "age",
+          "reference": 39.0,
+          "delta": 0.10658122193822184
+        },
+        {
+          "feature": "default",
+          "reference": "no",
+          "delta": -0.06505485615625195
+        },
+        {
+          "feature": "education",
+          "reference": "university.degree",
+          "delta": -0.03680389464102807
+        },
+        {
+          "feature": "poutcome",
+          "reference": "nonexistent",
+          "delta": -0.019670828663551743
+        },
+        {
+          "feature": "marital",
+          "reference": "married",
+          "delta": 0.017356677432091017
+        },
+        {
+          "feature": "housing",
+          "reference": "yes",
+          "delta": 0.0
+        },
+        {
+          "feature": "loan",
+          "reference": "no",
+          "delta": 0.0
+        }
+      ]
+    }
+  ],
+  "gains": [
+    {
+      "fraction": 0.05,
+      "capture": 0.07789473684210527
+    },
+    {
+      "fraction": 0.1,
+      "capture": 0.16042105263157894
+    },
+    {
+      "fraction": 0.15,
+      "capture": 0.23242105263157894
+    },
+    {
+      "fraction": 0.2,
+      "capture": 0.3128421052631579
+    },
+    {
+      "fraction": 0.25,
+      "capture": 0.3814736842105263
+    },
+    {
+      "fraction": 0.3,
+      "capture": 0.44505263157894737
+    },
+    {
+      "fraction": 0.35,
+      "capture": 0.5010526315789474
+    },
+    {
+      "fraction": 0.39999999999999997,
+      "capture": 0.5418947368421053
+    },
+    {
+      "fraction": 0.44999999999999996,
+      "capture": 0.5802105263157895
+    },
+    {
+      "fraction": 0.49999999999999994,
+      "capture": 0.6143157894736843
+    },
+    {
+      "fraction": 0.5499999999999999,
+      "capture": 0.6564210526315789
+    },
+    {
+      "fraction": 0.6,
+      "capture": 0.6943157894736842
+    },
+    {
+      "fraction": 0.65,
+      "capture": 0.7343157894736843
+    },
+    {
+      "fraction": 0.7,
+      "capture": 0.7776842105263158
+    },
+    {
+      "fraction": 0.75,
+      "capture": 0.8105263157894737
+    },
+    {
+      "fraction": 0.7999999999999999,
+      "capture": 0.8538947368421053
+    },
+    {
+      "fraction": 0.85,
+      "capture": 0.8913684210526316
+    },
+    {
+      "fraction": 0.9,
+      "capture": 0.9292631578947368
+    },
+    {
+      "fraction": 0.95,
+      "capture": 0.9667368421052631
+    },
+    {
+      "fraction": 1.0,
+      "capture": 1.0
+    }
+  ],
+  "persistence": {
+    "n": 20,
+    "max_absolute_difference": 8.326672684688674e-17
+  },
+  "tp1_reference": {
+    "ap_random": 0.498,
+    "roc_random": 0.825,
+    "capture_top20_random": 0.674,
+    "roc_temporal_macro": 0.492
+  },
+  "environment": {
+    "python": "3.14.6",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  },
+  "limitations": [
+    "Evaluación retrospectiva: el histórico ya fue examinado en TP1; falta una campaña externa intacta.",
+    "Un banco portugués, datos de 2008–2010; no valida uso comercial actual.",
+    "No hay identificador de cliente: no se puede garantizar independencia por persona.",
+    "La etiqueta resume la campaña; no identifica el efecto causal de una llamada ni beneficio económico.",
+    "Las probabilidades calibradas en un período pueden descalibrarse al cambiar la prevalencia.",
+    "Las ventanas respetan orden de registros, no intervalos de calendario iguales: no existe fecha completa."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "selected": "Optuna 14 logistic",
+  "features": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "pdays",
+    "previous",
+    "poutcome"
+  ],
+  "threshold": 0.16056224197113017,
+  "source_sha256": "74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8",
+  "environment": {
+    "python": "3.14.6",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  },
+  "test": {
+    "n": 6177,
+    "prevalence": 0.38449085316496684,
+    "ap": 0.5207578780147195,
+    "ap_lift": 1.3544090157881779,
+    "roc_auc": 0.6346621445776461,
+    "precision": 0.46505797555625195,
+    "recall": 0.6248421052631579,
+    "f1": 0.5332375134746676,
+    "capture_top20": 0.3128421052631579,
+    "brier": 0.24764940428421636,
+    "contact_fraction": 0.5165938157681722
+  },
+  "limitations": [
+    "Evaluación retrospectiva: el histórico ya fue examinado en TP1; falta una campaña externa intacta.",
+    "Un banco portugués, datos de 2008–2010; no valida uso comercial actual.",
+    "No hay identificador de cliente: no se puede garantizar independencia por persona.",
+    "La etiqueta resume la campaña; no identifica el efecto causal de una llamada ni beneficio económico.",
+    "Las probabilidades calibradas en un período pueden descalibrarse al cambiar la prevalencia.",
+    "Las ventanas respetan orden de registros, no intervalos de calendario iguales: no existe fecha completa."
+  ]
+}

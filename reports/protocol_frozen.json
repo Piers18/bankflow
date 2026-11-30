@@ -1,0 +1,8 @@
+{
+  "model": "Optuna 14 logistic",
+  "threshold": 0.16056224197113017,
+  "calibration_end": 31911,
+  "policy_end": 34999,
+  "test_start": 34999,
+  "selected_k": 2
+}

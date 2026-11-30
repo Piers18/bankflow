@@ -1,0 +1,5 @@
+# Conservar los bytes del dataset original para verificar su SHA-256.
+/data/raw/*.csv -text
+*.joblib binary
+*.sqlite3 binary
+*.png binary

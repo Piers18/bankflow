@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.env
+*.log
+dist/
+~$*
+
+# Entrega académica local; fuera del repositorio público.
+/docs/
+/requirements-informe.txt
+/MANIFEST_SHA256.json
+/scripts/build_apa_report.py
+/scripts/build_deliverables.py
+/scripts/report_authors.py
+/scripts/package.py

@@ -1,0 +1,65 @@
+{
+  "selected": {
+    "name": "Optuna 14 logistic",
+    "family": "logistic",
+    "params": {
+      "C": 0.20062082494946587,
+      "spline": true
+    },
+    "context": false,
+    "pca": false,
+    "folds": [
+      {
+        "fold": 1,
+        "n": 3500,
+        "prevalence": 0.058,
+        "ap": 0.05703382580297976,
+        "ap_lift": 0.9833418241893062,
+        "roc_auc": 0.4839210448071168,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "capture_top20": 0.1724137931034483,
+        "brier": 0.054957514773513,
+        "contact_fraction": 0.0
+      },
+      {
+        "fold": 2,
+        "n": 3500,
+        "prevalence": 0.052,
+        "ap": 0.06689849014989843,
+        "ap_lift": 1.2865094259595853,
+        "roc_auc": 0.5335060509111142,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "capture_top20": 0.22527472527472528,
+        "brier": 0.04927166462598279,
+        "contact_fraction": 0.0
+      },
+      {
+        "fold": 3,
+        "n": 3500,
+        "prevalence": 0.11514285714285714,
+        "ap": 0.17596426909879767,
+        "ap_lift": 1.5282256621483667,
+        "roc_auc": 0.6254844398365184,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "capture_top20": 0.3225806451612903,
+        "brier": 0.10582969126997896,
+        "contact_fraction": 0.0
+      }
+    ],
+    "ap_mean": 0.09996552835055862,
+    "ap_std": 0.05388991462328785,
+    "ap_lift_mean": 1.2660256374324195,
+    "roc_auc_mean": 0.5476371785182498,
+    "capture_top20_mean": 0.24008972117982127,
+    "seconds": 0.30972804105840623
+  },
+  "criterion": "media de AP/prevalencia en tres ventanas temporales del primer 70%",
+  "seed": 42,
+  "data_sha256": "74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8"
+}
