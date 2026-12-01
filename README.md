@@ -266,7 +266,3 @@ assets/         Captura de la aplicación para el README
 ## Datos y autoría
 
 Datos: Moro, S., Rita, P., & Cortez, P. (2014). *Bank Marketing* [Conjunto de datos]. UCI Machine Learning Repository. [DOI: 10.24432/C5K306](https://doi.org/10.24432/C5K306). Versión utilizada: `bank-additional-full.csv`, **41 188 filas × 21 columnas**, bajo licencia **CC BY 4.0**. La atribución de los datos no implica una licencia para el código del repositorio.
-
-Proyecto desarrollado por **Piero Antonio Aguilar Anticona** y **Humberto Chumbiauca Camac** en el curso Data Mining Tools CC209 de la Universidad Peruana de Ciencias Aplicadas. Docente: Carlos Fernando Montoya Cubas.
-
-Se utilizó IA generativa como apoyo significativo en implementación, pruebas, interfaz y documentación. La comprensión, revisión y sustentación de procedimientos y resultados corresponde a los integrantes.
